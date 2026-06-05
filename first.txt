@@ -1,0 +1,267 @@
+Cheat Sheet
+Introduction to NumPy
+What is NumPy?
+
+NumPy stands for Numerical Python.
+
+It is a Python library used for:
+
+Working with numbers
+Working with arrays
+Mathematical calculations
+Scientific computing
+Machine Learning and Data Science
+
+Without NumPy, we usually store multiple values using Python lists.
+
+With NumPy, we use NumPy Arrays, which are faster and more powerful.
+
+Why NumPy?
+
+Suppose we want to store marks of students.
+
+Using List
+marks = [90, 85, 78, 92]
+Using NumPy
+import numpy as np
+
+marks = np.array([90, 85, 78, 92])
+
+NumPy arrays provide:
+
+Faster execution
+Less memory usage
+Easy mathematical operations
+Why NumPy is Faster than Lists?
+Python List
+Stores references to objects
+Different data types allowed
+More memory required
+a = [1, 2, 3, 4]
+NumPy Array
+Stores same type of data
+Stored continuously in memory
+Optimized using C language internally
+a = np.array([1, 2, 3, 4])
+Comparison
+Feature	Python List	NumPy Array
+Speed	Slow	Fast
+Memory Usage	More	Less
+Mathematical Operations	Difficult	Easy
+Data Type	Mixed	Same Type
+Machine Learning Usage	Rare	Very Common
+Installing NumPy
+
+Open Terminal / Command Prompt
+
+pip install numpy
+Possible Mistake - 1
+Code
+pip install Numpy
+Problem
+
+Although it may work on many systems, the official package name is:
+
+pip install numpy
+
+Use lowercase letters.
+
+Importing NumPy
+Code
+import numpy
+
+Now NumPy can be used.
+
+Better Way
+Code
+import numpy as np
+
+np is an alias (short name).
+
+Almost every Python developer uses this style.
+
+Why use np?
+
+Instead of writing:
+
+numpy.array([1,2,3])
+
+we can write:
+
+np.array([1,2,3])
+
+Less typing and easier to read.
+
+Example - 1
+Code
+import numpy as np
+
+a = np.array([10, 20, 30])
+
+print(a)
+Output
+[10 20 30]
+Example - 2
+Code
+import numpy as np
+
+numbers = np.array([1, 2, 3, 4, 5])
+
+print(numbers)
+Output
+[1 2 3 4 5]
+Possible Mistakes
+Mistake - 1
+Code
+import numpy as np
+
+a = array([1,2,3])
+Output
+NameError
+Explanation
+
+array() belongs to NumPy.
+
+Correct code:
+
+import numpy as np
+
+a = np.array([1,2,3])
+Mistake - 2
+Code
+import np
+Output
+ModuleNotFoundError
+Explanation
+
+np is not a library.
+
+Correct:
+
+import numpy as np
+Mistake - 3
+Code
+import numpy as np
+
+a = np.array(1,2,3)
+Output
+TypeError
+Correct
+a = np.array([1,2,3])
+
+Values must be inside a list.
+
+Important Notes
+NumPy Full Form
+Numerical Python
+Standard Import Statement
+import numpy as np
+Create Array
+np.array([1,2,3])
+Install NumPy
+pip install numpy
+MCQs
+Q1. NumPy stands for?
+
+A. Number Python
+
+B. Numerical Python
+
+C. Numeric Programming
+
+D. New Python
+
+✅ Answer: B
+
+Q2. Which statement is correct?
+
+A. NumPy is slower than lists
+
+B. NumPy uses more memory
+
+C. NumPy arrays are faster
+
+D. NumPy cannot store numbers
+
+✅ Answer: C
+
+Q3. Which is the correct import statement?
+
+A.
+
+import np
+
+B.
+
+include numpy
+
+C.
+
+import numpy as np
+
+D.
+
+numpy import
+
+✅ Answer: C
+
+Q4. Which function creates a NumPy array?
+
+A.
+
+np.list()
+
+B.
+
+np.array()
+
+C.
+
+np.make()
+
+D.
+
+np.create()
+
+✅ Answer: B
+
+Coding Exercises
+Exercise 1
+
+Create a NumPy array containing:
+
+10 20 30 40 50
+
+Print the array.
+
+Exercise 2
+
+Create an array:
+
+5 10 15 20
+
+Print it.
+
+Exercise 3
+
+Import NumPy using alias np.
+
+Create an array:
+
+100 200 300
+
+Print it.
+
+Exercise 4
+
+Create an array of your favorite 5 numbers and print it.
+
+Exercise 5
+
+Find the error:
+
+import numpy as np
+
+a = array([1,2,3])
+
+print(a)
